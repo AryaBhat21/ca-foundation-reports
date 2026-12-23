@@ -1,0 +1,8 @@
+# Ignore sensitive data, source scripts, and local environments
+*.xlsx
+*.csv
+*.py
+.env
+__pycache__/
+*.pyc
+.venv/
